@@ -218,7 +218,7 @@ builder.Host.UseWindowsService(options =>
 {
   "AuthFlow": {
     "ProductId": "your-product-id",
-    "ServerUrl": "https://auth-flow-dun.vercel.app",
+    "ServerUrl": "https://licences.billy.ink",
     "LicenseKey": "", // dev/testing fallback only - production uses the .lic import flow
     "GracePeriodDays": 7,
     "HeartbeatIntervalMinutes": 60,
@@ -275,7 +275,7 @@ donnée propre à un client ou à un produit réel :
 - Aucun `ProductId`, `licenseKey`, ou clé publique de signature réels codés
   en dur - `appsettings.json` du template a ces champs vides/à remplir par
   le développeur qui génère l'app.
-- La seule URL en dur est `https://auth-flow-dun.vercel.app`, l'endpoint
+- La seule URL en dur est `https://licences.billy.ink`, l'endpoint
   **public** de la plateforme SaaS AuthFlow elle-même (pas un secret) -
   c'est l'équivalent de documenter l'URL d'une API publique.
 - La logique de vérification de signature Ed25519/validation de licence est
